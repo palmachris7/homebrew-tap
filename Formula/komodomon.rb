@@ -1,15 +1,15 @@
 class Komodomon < Formula
   desc "Apple Silicon performance, thermal, power, and fan monitor TUI"
   homepage "https://github.com/palmachris7/komodomon"
-  url "https://github.com/palmachris7/komodomon/archive/refs/tags/v0.1.3.tar.gz"
-  sha256 "9a537e2c9745444e0fafd05a40e3aa961a1aea446b3e3f3e1891547c08fb0a60"
+  url "https://github.com/palmachris7/komodomon/archive/refs/tags/v0.1.4.tar.gz"
+  sha256 "ddbc6597f58e301481d9ebdd2bed9f37b37dc9fb0cf07ccc4bb6e155d2a134e3"
   license "MIT"
   depends_on :macos
 
   # Apple Silicon: prebuilt binary from GitHub Release (no compiling needed).
   on_arm do
-    url "https://github.com/palmachris7/komodomon/releases/download/v0.1.3/komodomon-v0.1.3-arm64.tar.gz"
-    sha256 "bf9abb730942304ed3bee95bcb1f81d2091d06de325fe843da700f73f4a5eba5"
+    url "https://github.com/palmachris7/komodomon/releases/download/v0.1.4/komodomon-v0.1.4-arm64.tar.gz"
+    sha256 "833011530549e41201898db8c3148ffdff479a36c450ea687bf135ac24ae25d0"
   end
 
   on_intel do
